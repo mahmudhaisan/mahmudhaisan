@@ -7,7 +7,7 @@ WooCommerce Systems Engineer. I build and fix checkout, payments, custom plugins
 ## Code you can read
 - [Multi-step checkout](https://github.com/mahmudhaisan/multi-step-ajax-checkout): a WooCommerce checkout split into steps. [Case study](https://mahmudhaisan.com/work/multi-step-woocommerce-checkout-plugin/)
 - [Lottery and jackpot products](https://github.com/mahmudhaisan/simple-progressive-jackpot-plugin): ticket numbers, timed draws and a My Account page. [Case study](https://mahmudhaisan.com/work/woocommerce-lottery-platform/)
-- [Product options](https://github.com/mahmudhaisan/product-plus-woocommerce-product-options): extra fields on WooCommerce products
+- [Product options](https://github.com/mahmudhaisan/product-plus-woocommerce-product-options) (work in progress): a form builder for extra fields on WooCommerce products
 
 ## Worth reading
 - [What six WooCommerce gateways do to your order status](https://mahmudhaisan.com/woocommerce-payment-gateway-order-status-comparison/)
